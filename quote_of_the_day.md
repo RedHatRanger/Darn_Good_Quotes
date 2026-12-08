@@ -256,22 +256,25 @@ Daily Quotes:
 - [2026-11-04: "If you want to win, you have to do better than your best. You have to give one hundred and ten percent. That is what gives you that winning edge." —Hank Hill, King of the Hill](./images/2026-11-04%20-%20Hank%20Hill.png)
 - [2026-11-05: "Your future hasn't been written yet. No one's has. Your future is whatever you make it, so make it a good one." -Doc Brown](./images/2026-11-05%20-%20Doc%20Brown.png)
 - [2026-11-06: "The craft of programming begins with empathy, not formatting or languages or tools or algorithms or data structures." -Kent Beck](./images/2026-11-06%20-%20Kent%20Beck.png)
-- 2026-11-09: "The craft of programming begins with empathy, not formatting or languages or tools or algorithms or data structures." -Kent Beck
-2026-11-10: "A sailor without a destination cannot hope for a favorable wind." -Leon Tec
-2026-11-12: "You only live once - but if you work it right, once is enough." -Joe E. Lewis
-2026-11-13: "The whole secret of life is to be interested in one thing profoundly and in a thousand things well." -Horace Walpole
-[2026-11-16: "You have to have confidence in your ability, and then be tough enough to follow through." -Rosalynn Carter](./images/2026-11-16%20-%20Rocky%20Balboa%20-%20Rosalynn%20Carter.png)
+- [2026-11-09: "The man who removes a mountain begins by carrying away small stones." -Confucius]()
+- 2026-11-10: "A sailor without a destination cannot hope for a favorable wind." -Leon Tec
+- 2026-11-12: "You only live once - but if you work it right, once is enough." -Joe E. Lewis
+- 2026-11-13: "The whole secret of life is to be interested in one thing profoundly and in a thousand things well." -Horace Walpole
+- [2026-11-16: "You have to have confidence in your ability, and then be tough enough to follow through." -Rosalynn Carter](./images/2026-11-16%20-%20Rocky%20Balboa%20-%20Rosalynn%20Carter.png)
 - [2026-11-17: "If I accept the sunshine and warmth, then I must also accept the thunder and lightning." -Khalil Gibran]()
 - [2026-11-18: "Destiny is a name often given in retrospect to choices that had dramatic consequences." -J.K. Rowling]()
 - 2026-11-19: "It still holds true that man is most uniquely human when he turns obstacles into opportunities." -Eric Hoffer
-2026-11-20: "Genius is one percent inspiration, ninety-nine percent perspiration." -Thomas A. Edison
-2026-11-23: "The game of life is the game of boomerangs: Our thoughts, deeds and words return to us sooner or later, with astounding accuracy." -Florence Shinn
-2026-11-24: "Decide what you want, decide what you are willing to exchange for it. Establish your priorities and go to work." -H.L. Hunt
-2026-11-25: "You can't help someone get up a hill without getting closer to the top yourself." -Norman Schwarzkopf
-2026-11-27: "The minute one utters a certainty, the opposite comes to mind." -May Sarton
-2026-11-30: "Self-respect is the cornerstone of all virtue." -John Herschel
-2026-12-01: "A problem is a chance for you to do your best." -Duke Ellington
-2026-12-02: "No one has ever had an idea in a dress suit." -Sir Frederick G. Banting
-2026-12-03: "You can't go back and change the beginning but you can start where you are and change the ending." -C.S. Lewis
-2026-12-04: "Nothing great comes into being all at once, not even a bunch of grapes or a fig." -Epictetus "We delight in the beauty of the butterfly, but rarely admit the changes it has gone through to achieve that beauty." — Maya Angelou "Don't let yesterday use up too much of today." — Will Rogers
+- 2026-11-20: "Genius is one percent inspiration, ninety-nine percent perspiration." -Thomas A. Edison
+- 2026-11-23: "The game of life is the game of boomerangs: Our thoughts, deeds and words return to us sooner or later, with astounding accuracy." -Florence Shinn
+- 2026-11-24: "Decide what you want, decide what you are willing to exchange for it. Establish your priorities and go to work." -H.L. Hunt
+- 2026-11-25: "You can't help someone get up a hill without getting closer to the top yourself." -Norman Schwarzkopf
+- 2026-11-27: "The minute one utters a certainty, the opposite comes to mind." -May Sarton
+- 2026-11-30: "Self-respect is the cornerstone of all virtue." -John Herschel
+- 2026-12-01: "A problem is a chance for you to do your best." -Duke Ellington
+- 2026-12-02: "No one has ever had an idea in a dress suit." -Sir Frederick G. Banting
+- 2026-12-03: "You can't go back and change the beginning but you can start where you are and change the ending." -C.S. Lewis
+- 2026-12-04: "Nothing great comes into being all at once, not even a bunch of grapes or a fig." -Epictetus
+
+"We delight in the beauty of the butterfly, but rarely admit the changes it has gone through to achieve that beauty." — Maya Angelou
+"Don't let yesterday use up too much of today." — Will Rogers
 
