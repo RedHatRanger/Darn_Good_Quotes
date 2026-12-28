@@ -274,10 +274,11 @@ Daily Quotes:
 - [2026-12-02: "No one has ever had an idea in a dress suit." -Sir Frederick G. Banting](./images/2026-12-02%20-%20Composers%20-%20Sir%20Frederick%20G.%20Banting.png)
 - [2026-12-03: "You can't go back and change the beginning but you can start where you are and change the ending." -C.S. Lewis](./images/2026-12-03%20-%20NeverEnding%20Story%20-%20C.S.%20Lewis.png)
 - [2026-12-04: "Nothing great comes into being all at once, not even a bunch of grapes or a fig." -Epictetus](./images/2026-12-04%20-%20Home%20Alone%20-%20Epictetus.png)
-- [2026-12-14: "We delight in the beauty of the butterfly, but rarely admit the changes it has gone through to achieve that beauty." -Maya Angelou](
-- [2026-12-15: "Don't let yesterday use up too much of today." -Will Rogers](
-- [2026-12-17: "Having a dream is what keeps you alive. Overcoming the challenges make life worth living." -Mary Tyler Moore](
-- [2026-12-18: "That is not what Geek means to me. We are more than the hobbies that we do or the things that we like. To me, Geek means an outsider, a rebel, a dreamer, a creator, a fighter. It's a person who dares to love something that isn't conventional." -Felicia Day](
-- [2026-12-21: "You've achieved success in your field when you don't know whether what you're doing is work or play." -Warren Beatty](
-- [2026-12-22: "Don't throw away the old bucket until you know whether the new one holds water." -Swedish Proverb](
+- [2026-12-14: "We delight in the beauty of the butterfly, but rarely admit the changes it has gone through to achieve that beauty." -Maya Angelou](./images/2026-12-14%20-%20Mary%20Angelou.jpg)
+- [2026-12-15: "Don't let yesterday use up too much of today." -Will Rogers](./images/2026-12-15%20-%20Will%20Rogers.jpg)
+- [2026-12-17: "Having a dream is what keeps you alive. Overcoming the challenges make life worth living." -Mary Tyler Moore](./images/2026-12-17%20-%20Mary%20Tyler%20More%20-%20A%20Christmas%20Story.jpg)
+- [2026-12-18: "That is not what Geek means to me. We are more than the hobbies that we do or the things that we like. To me, Geek means an outsider, a rebel, a dreamer, a creator, a fighter. It's a person who dares to love something that isn't conventional." -Felicia Day](./images/2026-12-18%20-%20Felicia%20Day%20-%20Rudolph%20The%20Red-Nosed%20Reindeer.jpg)
+- [2026-12-21: "You've achieved success in your field when you don't know whether what you're doing is work or play." -Warren Beatty](./images/2026-12-21%20-%20Warren%20Beatty%20-%20The%20IT%20Crowd.jpg)
+- [2026-12-22: "Don't throw away the old bucket until you know whether the new one holds water." -Swedish Proverb](./images/2026-12-22%20-%20Swedish%20Proverb%20-%20Star%20Trek%20and%20Star%20Wars.jpg)
+- 
 
